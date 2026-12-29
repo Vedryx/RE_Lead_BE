@@ -106,7 +106,7 @@ app:
     livekit-url: ${LIVEKIT_URL:wss://highrise-sn6i8vmc.livekit.cloud}
     agent-name: ${LIVEKIT_AGENT_NAME:the-real-estate}
     outbound-trunk-id: ${LIVEKIT_OUTBOUND_TRUNK_ID:ST_GLseRxeovrki}
-    caller-id: ${PLIVO_PHONE_NUMBER:+918031706564}
+    caller-id: ${PLIVO_PHONE_NUMBER:+918065520002}
 
   # Verifying that an egress webhook really came from LiveKit. Same key and secret
   # the agent dials with; without them every webhook is refused.
